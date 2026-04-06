@@ -1,0 +1,8 @@
+{
+  "groups": [
+    {
+      "name": "human_group",
+      "classes": ["person", "bottle", "chair"]
+    }
+  ]
+}
